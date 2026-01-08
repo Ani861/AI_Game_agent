@@ -1,6 +1,11 @@
 
 
-from google.adk.tools import tool
+try:
+    from google.adk.tools import tool
+except Exception:
+    def tool(func):
+        return func
+
 from state import game_state, VALID_MOVES
 from rules import decide_winner
 
