@@ -1,5 +1,3 @@
-# utils.py
-
 import random
 from state import VALID_MOVES
 

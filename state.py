@@ -1,5 +1,3 @@
-
-
 game_state = {
     "round": 1,
     "max_rounds": 3,

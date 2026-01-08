@@ -1,5 +1,3 @@
-
-
 from state import game_state
 from tools import validate_move, resolve_round, update_game_state
 from utils import bot_choose_move

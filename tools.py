@@ -1,5 +1,3 @@
-
-
 try:
     from google.adk.tools import tool
 except Exception:

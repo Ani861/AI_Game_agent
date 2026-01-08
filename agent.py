@@ -1,5 +1,3 @@
-
-
 from google.adk.agents import Agent
 from tools import validate_move, resolve_round, update_game_state
 
