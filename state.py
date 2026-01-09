@@ -6,7 +6,6 @@ game_state = {
     "user_bomb_used": False,
     "bot_bomb_used": False,
     "game_over": False,
-    # histories are used by the bot for simple prediction
     "user_history": [],
     "bot_history": []
 }

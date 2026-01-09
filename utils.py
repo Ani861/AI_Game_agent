@@ -4,7 +4,7 @@ from state import VALID_MOVES, game_state
 
 
 def bot_choose_move():
-    """Simple frequency-based bot with strategic bomb usage and pattern detection."""
+    
 
     user_history = game_state.get("user_history", [])
     bot_bomb_used = game_state.get("bot_bomb_used", False)
@@ -18,7 +18,6 @@ def bot_choose_move():
     if not user_history:
         return random.choice(rps)
 
-    # pattern detection (try to predict next move using last-2 sequence)
     predicted_user = None
     if len(user_history) >= 2:
         last_two = tuple(user_history[-2:])
@@ -37,7 +36,6 @@ def bot_choose_move():
     beat_map = {"rock": "paper", "paper": "scissors", "scissors": "rock"}
     predicted_counter = beat_map.get(predicted_user, random.choice(rps))
 
-    # Decide bomb usage
     rounds_left = max_rounds - (round_no - 1)
     use_bomb = False
     if (not bot_bomb_used):
@@ -49,7 +47,6 @@ def bot_choose_move():
     if use_bomb:
         return "bomb"
 
-    # choose predicted counter with high prob, but reduce confidence if user's moves look uniform
     counts = Counter(user_history)
     most_common_count = counts.most_common(1)[0][1]
     total = len(user_history)
